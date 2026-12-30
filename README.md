@@ -1,36 +1,126 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Algo Lab
+
+**An interactive platform to learn, visualize, and understand Data Structures and Algorithms.**
+
+Algo Lab is a web-based learning platform designed to make Data Structures and Algorithms easier to understand through interactive visualizations, complexity analysis, and hands-on exploration.
+
+## Features
+
+### 1. Algorithm Visualizer
+- Visualize algorithms step by step.
+- Play, pause, reset, and navigate through execution.
+- Control animation speed.
+- Observe comparisons, swaps, and other operations.
+- Explore sorting, searching, and other algorithm categories.
+
+### 2. Complexity Analyser
+- Understand time and space complexity.
+- Explore Big O, Big Ω, and Big Θ notation.
+- Compare algorithm performance.
+- Analyze best, average, and worst-case scenarios.
+
+### 3. Data Structures Lab
+Explore and understand major data structures, including:
+
+- Arrays
+- Linked Lists
+- Stacks
+- Queues
+- Hash Tables
+- Trees and Binary Search Trees
+- Heaps
+- Graphs
+- Tries
+- Disjoint Sets
+- Segment Trees
+- Fenwick Trees
+
+### 4. Algorithms Library
+A collection of algorithms with explanations, implementation details, and complexity information.
+
+### 5. Practice
+Practice DSA concepts and strengthen problem-solving skills.
+
+## Tech Stack
+
+- **Frontend:** Next.js, React, TypeScript
+- **Styling:** CSS
+- **Icons:** Lucide React
+- **State Management:** Zustand
+- **Charts:** Recharts
+- **Testing:** Vitest
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- npm, yarn, pnpm, or bun
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ramanuj-droid/Algorithm-Lab.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd Algorithm-Lab
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+Algorithm-Lab/
+├── app/
+│   ├── components/
+│   ├── constants/
+│   ├── data-structures/
+│   ├── visualizer/
+│   ├── complexity/
+│   ├── algorithms/
+│   ├── practice/
+│   ├── settings/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── public/
+├── package.json
+├── tsconfig.json
+└── README.md
+```
 
-## Learn More
+*The project structure will evolve as development progresses.*
 
-To learn more about Next.js, take a look at the following resources:
+## Project Goals
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Make DSA learning visual and interactive.
+- Simplify complex algorithmic concepts.
+- Provide a unified environment for learning and experimentation.
+- Help developers improve their problem-solving skills.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Status
 
-## Deploy on Vercel
+🚧 **Currently in Development**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Made with ❤️ for developers and DSA learners.
