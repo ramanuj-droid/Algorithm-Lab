@@ -1,0 +1,198 @@
+
+.home-features {
+  width: 100%;
+  padding: 8px 2px 30px;
+}
+
+/* Heading */
+
+.features-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px;
+}
+
+.features-eyebrow {
+  display: inline-block;
+  margin-bottom: 9px;
+  color: var(--secondary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.features-heading h2 {
+  color: var(--foreground);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.features-heading p {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Feature Grid */
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* Feature Card */
+
+.feature-card {
+  --card-accent: #a78bfa;
+  --card-tint: rgba(139, 92, 246, 0.09);
+  --card-border: rgba(139, 92, 246, 0.22);
+
+  display: flex;
+  flex-direction: column;
+
+  min-height: 225px;
+  padding: 21px;
+
+  background:
+    linear-gradient(
+      145deg,
+      var(--card-tint),
+      transparent 65%
+    ),
+    var(--surface);
+
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  text-decoration: none;
+  color: var(--foreground);
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Purple - Algorithm Visualizer */
+
+.feature-card:nth-child(1) {
+  --card-accent: #a78bfa;
+  --card-tint: rgba(139, 92, 246, 0.11);
+  --card-border: rgba(139, 92, 246, 0.35);
+}
+
+/* Cyan - Complexity Analyser */
+
+.feature-card:nth-child(2) {
+  --card-accent: #38bdf8;
+  --card-tint: rgba(14, 165, 233, 0.10);
+  --card-border: rgba(56, 189, 248, 0.35);
+}
+
+/* Emerald - Data Structures */
+
+.feature-card:nth-child(3) {
+  --card-accent: #34d399;
+  --card-tint: rgba(16, 185, 129, 0.10);
+  --card-border: rgba(52, 211, 153, 0.35);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--card-accent);
+  box-shadow: 0 8px 25px var(--card-tint);
+}
+
+/* Card Top */
+
+.feature-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.feature-icon {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--card-accent);
+  background: var(--card-tint);
+
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+}
+
+.feature-number {
+  color: var(--card-accent);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Card Content */
+
+.feature-card h3 {
+  font-size: 16px;
+  font-weight: 650;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Card Bottom */
+
+.feature-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: auto;
+  padding-top: 22px;
+
+  color: var(--card-accent);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.feature-card-bottom svg {
+  transition: transform 0.2s ease;
+}
+
+.feature-card:hover .feature-card-bottom svg {
+  transform: translate(3px, -3px);
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+  .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .features-heading h2 {
+    font-size: 19px;
+  }
+
+  .feature-card {
+    min-height: 205px;
+  }
+}
