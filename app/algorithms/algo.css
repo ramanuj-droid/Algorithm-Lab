@@ -1,0 +1,307 @@
+
+.algo-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 5px 0 35px;
+}
+
+/* Breadcrumb */
+
+.algo-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 32px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.algo-breadcrumb a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.algo-breadcrumb a:hover {
+  color: var(--primary);
+}
+
+.algo-breadcrumb-active {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+/* Hero */
+
+.algo-hero {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 48px;
+}
+
+.algo-hero-icon {
+  width: 105px;
+  height: 105px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c4adff;
+  background: rgba(121, 87, 255, 0.2);
+  border: 1px solid rgba(145, 111, 255, 0.4);
+  border-radius: 22px;
+}
+
+.algo-hero h1 {
+  margin: 0 0 9px;
+  color: var(--foreground);
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 750;
+  letter-spacing: -1.2px;
+}
+
+.algo-hero p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Cards Grid */
+
+.algo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Individual Card */
+
+.algo-card {
+  min-width: 0;
+  min-height: 285px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.algo-card:hover {
+  transform: translateY(-5px);
+}
+
+.algo-card-visual {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.algo-card-visual svg {
+  filter: drop-shadow(0 5px 12px currentColor);
+}
+
+.algo-card-content {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.algo-card-info {
+  min-width: 0;
+}
+
+.algo-card h2 {
+  margin: 0 0 9px;
+  color: var(--foreground);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.algo-card p {
+  max-width: 300px;
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.algo-examples {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+.algo-card-arrow {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  border-radius: 11px;
+  transition: transform 0.2s ease;
+}
+
+.algo-card:hover .algo-card-arrow {
+  transform: translateX(3px);
+}
+
+/* Dynamic Programming - Purple */
+
+.algo-card:nth-child(1) .algo-card-visual {
+  color: #a78bfa;
+}
+
+.algo-card:nth-child(1) .algo-card-arrow {
+  background: #7c3aed;
+}
+
+.algo-card:nth-child(1):hover {
+  border-color: #7c3aed;
+}
+
+/* Greedy - Blue */
+
+.algo-card:nth-child(2) .algo-card-visual {
+  color: #38bdf8;
+}
+
+.algo-card:nth-child(2) .algo-card-arrow {
+  background: #0284c7;
+}
+
+.algo-card:nth-child(2):hover {
+  border-color: #0284c7;
+}
+
+/* Divide and Conquer - Pink */
+
+.algo-card:nth-child(3) .algo-card-visual {
+  color: #f472b6;
+}
+
+.algo-card:nth-child(3) .algo-card-arrow {
+  background: #db2777;
+}
+
+.algo-card:nth-child(3):hover {
+  border-color: #db2777;
+}
+
+/* Backtracking - Green */
+
+.algo-card:nth-child(4) .algo-card-visual {
+  color: #34d399;
+}
+
+.algo-card:nth-child(4) .algo-card-arrow {
+  background: #059669;
+}
+
+.algo-card:nth-child(4):hover {
+  border-color: #059669;
+}
+
+/* Branch and Bound - Yellow */
+
+.algo-card:nth-child(5) .algo-card-visual {
+  color: #fbbf24;
+}
+
+.algo-card:nth-child(5) .algo-card-arrow {
+  background: #d97706;
+}
+
+.algo-card:nth-child(5):hover {
+  border-color: #d97706;
+}
+
+/* Brute Force - Orange */
+
+.algo-card:nth-child(6) .algo-card-visual {
+  color: #fb923c;
+}
+
+.algo-card:nth-child(6) .algo-card-arrow {
+  background: #ea580c;
+}
+
+.algo-card:nth-child(6):hover {
+  border-color: #ea580c;
+}
+
+/* Responsive */
+
+@media (max-width: 1250px) {
+  .algo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 950px) {
+  .algo-hero {
+    margin-bottom: 35px;
+  }
+}
+
+@media (max-width: 600px) {
+  .algo-page {
+    padding-top: 0;
+  }
+
+  .algo-breadcrumb {
+    margin-bottom: 25px;
+  }
+
+  .algo-hero {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .algo-hero-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 14px;
+  }
+
+  .algo-hero-icon svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .algo-hero h1 {
+    font-size: 26px;
+  }
+
+  .algo-hero p {
+    font-size: 13px;
+  }
+
+  .algo-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .algo-card {
+    min-height: 260px;
+  }
+}

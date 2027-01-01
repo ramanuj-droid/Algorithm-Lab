@@ -1,0 +1,60 @@
+
+.complexity-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 22px;
+  margin-bottom: 18px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.complexity-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.complexity-heading-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  background: rgba(121, 87, 255, 0.12);
+  border-radius: 10px;
+}
+
+.complexity-heading h2 {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.complexity-heading p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.complexity-algorithm {
+  padding: 8px 13px;
+  color: var(--secondary);
+  background: rgba(121, 87, 255, 0.12);
+  border: 1px solid rgba(121, 87, 255, 0.2);
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .complexity-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

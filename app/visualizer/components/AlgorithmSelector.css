@@ -1,0 +1,143 @@
+
+.algorithm-selector {
+  width: 260px;
+  min-width: 260px;
+  height: fit-content;
+  max-height: calc(100vh - 190px);
+  overflow-y: auto;
+  padding: 18px 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+
+.algorithm-selector::-webkit-scrollbar {
+  width: 4px;
+}
+
+.algorithm-selector::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 10px;
+}
+
+.algorithm-selector-heading {
+  padding: 0 4px;
+  margin-bottom: 17px;
+}
+
+.algorithm-selector-heading h2 {
+  margin: 0 0 5px;
+  color: var(--foreground);
+  font-size: 17px;
+  font-weight: 650;
+}
+
+.algorithm-selector-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.algorithm-category {
+  margin-bottom: 5px;
+}
+
+.algorithm-category-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 9px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--foreground);
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.2s ease;
+}
+
+.algorithm-category-button:hover {
+  background: var(--surface-secondary);
+}
+
+.algorithm-category-button.expanded {
+  color: #fff;
+  background: var(--primary);
+}
+
+.algorithm-category-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.algorithm-count {
+  opacity: 0.75;
+}
+
+.algorithm-options {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 6px 0 5px 10px;
+}
+
+.algorithm-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 28px;
+  padding: 4px 9px;
+  border-radius: 7px;
+  color: var(--foreground);
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.algorithm-option:hover {
+  background: var(--surface-secondary);
+}
+
+.algorithm-option.selected {
+  background: color-mix(in srgb, var(--primary) 28%, transparent);
+  color: var(--foreground);
+}
+
+.algorithm-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.custom-radio {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--muted);
+  border-radius: 50%;
+}
+
+.algorithm-option.selected .custom-radio {
+  border-color: var(--primary);
+}
+
+.algorithm-option.selected .custom-radio::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+@media (max-width: 900px) {
+  .algorithm-selector {
+    width: 100%;
+    min-width: 0;
+    max-height: 420px;
+  }
+}

@@ -1,0 +1,124 @@
+
+.practice-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.practice-kpi-card {
+  min-width: 0;
+  padding: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.practice-kpi-card:hover {
+  transform: translateY(-3px);
+}
+
+.practice-kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.practice-kpi-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+}
+
+.practice-kpi-info > span {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.practice-kpi-info h2 {
+  margin: 7px 0 5px;
+  color: var(--foreground);
+  font-size: 27px;
+  font-weight: 750;
+}
+
+.practice-kpi-info p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Purple */
+
+.practice-kpi-card.purple .practice-kpi-icon {
+  color: #a78bfa;
+  background: rgba(124, 58, 237, 0.15);
+}
+
+.practice-kpi-card.purple:hover {
+  border-color: #7c3aed;
+}
+
+/* Green */
+
+.practice-kpi-card.green .practice-kpi-icon {
+  color: #34d399;
+  background: rgba(5, 150, 105, 0.15);
+}
+
+.practice-kpi-card.green:hover {
+  border-color: #059669;
+}
+
+/* Orange */
+
+.practice-kpi-card.orange .practice-kpi-icon {
+  color: #fb923c;
+  background: rgba(234, 88, 12, 0.15);
+}
+
+.practice-kpi-card.orange:hover {
+  border-color: #ea580c;
+}
+
+/* Blue */
+
+.practice-kpi-card.blue .practice-kpi-icon {
+  color: #38bdf8;
+  background: rgba(2, 132, 199, 0.15);
+}
+
+.practice-kpi-card.blue:hover {
+  border-color: #0284c7;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .practice-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .practice-kpi-grid {
+    gap: 12px;
+  }
+
+  .practice-kpi-card {
+    padding: 15px;
+  }
+
+  .practice-kpi-info h2 {
+    font-size: 23px;
+  }
+}

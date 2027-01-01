@@ -1,0 +1,88 @@
+
+.code-editor {
+  width: 100%;
+  overflow: hidden;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.code-editor-topbar {
+  height: 48px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface-secondary);
+  border-bottom: 1px solid var(--border);
+}
+
+.code-editor-file {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.code-file-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.code-editor-language {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.code-editor-content {
+  display: flex;
+  min-height: 480px;
+  max-height: 650px;
+  overflow: auto;
+  padding: 20px 0;
+  background: var(--card-bg);
+}
+
+.code-line-numbers {
+  min-width: 55px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 0 15px;
+  color: var(--muted);
+  border-right: 1px solid var(--border);
+  user-select: none;
+  font-family: monospace;
+  font-size: 13px;
+  line-height: 24px;
+}
+
+.code-editor-pre {
+  margin: 0;
+  padding: 0 22px;
+  color: var(--foreground);
+  font-family: "Fira Code", "Consolas", monospace;
+  font-size: 13px;
+  line-height: 24px;
+  white-space: pre;
+  tab-size: 4;
+}
+
+.code-editor-pre code {
+  font-family: inherit;
+}
+
+@media (max-width: 600px) {
+  .code-editor-content {
+    min-height: 400px;
+  }
+
+  .code-editor-pre {
+    padding-left: 14px;
+    font-size: 12px;
+  }
+}

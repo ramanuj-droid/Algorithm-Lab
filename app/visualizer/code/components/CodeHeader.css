@@ -1,0 +1,102 @@
+
+.code-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 22px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.code-header-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.code-header-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  background: rgba(121, 87, 255, 0.12);
+  border-radius: 10px;
+}
+
+.code-header-title h2 {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.code-header-title p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.code-language {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.code-language label {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.code-language-select {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.code-language-select select {
+  appearance: none;
+  min-width: 145px;
+  padding: 10px 36px 10px 13px;
+  color: var(--foreground);
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.code-language-select select:focus {
+  border-color: var(--primary);
+}
+
+.code-language-select option {
+  color: var(--foreground);
+  background: var(--card-bg);
+}
+
+.code-language-select svg {
+  position: absolute;
+  right: 11px;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .code-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .code-language {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

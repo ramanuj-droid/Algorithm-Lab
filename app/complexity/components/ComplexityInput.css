@@ -1,0 +1,162 @@
+
+.complexity-input-card {
+  min-width: 0;
+  padding: 22px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.complexity-input-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.complexity-input-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--secondary);
+}
+
+.complexity-input-title h2 {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 19px;
+}
+
+.complexity-language {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.complexity-language select {
+  appearance: none;
+  min-width: 145px;
+  padding: 11px 35px 11px 14px;
+  color: var(--foreground);
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.complexity-language select option {
+  background: var(--card-bg);
+  color: var(--foreground);
+}
+
+.complexity-language svg {
+  position: absolute;
+  right: 11px;
+  pointer-events: none;
+  color: var(--muted);
+}
+
+.complexity-code-editor {
+  display: flex;
+  height: 425px;
+  overflow: auto;
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.complexity-line-numbers {
+  min-width: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0;
+  padding: 15px 12px;
+  color: var(--muted);
+  border-right: 1px solid var(--border);
+  font-family: monospace;
+  font-size: 13px;
+  line-height: 25px;
+  user-select: none;
+}
+
+.complexity-code-editor textarea {
+  flex: 1;
+  min-width: 0;
+  min-height: 100%;
+  padding: 15px;
+  resize: none;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--foreground);
+  font-family: "Fira Code", Consolas, monospace;
+  font-size: 13px;
+  line-height: 25px;
+  white-space: pre;
+  tab-size: 4;
+}
+
+.complexity-input-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.complexity-analyze-btn,
+.complexity-clear-btn {
+  height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.complexity-analyze-btn {
+  flex: 1;
+  color: #fff;
+  background: linear-gradient(110deg, #7025d9, #8b35ee);
+  border: 1px solid #933cff;
+}
+
+.complexity-analyze-btn:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+
+.complexity-analyze-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.complexity-clear-btn {
+  min-width: 125px;
+  color: var(--foreground);
+  background: transparent;
+  border: 1px solid var(--border);
+}
+
+.complexity-clear-btn:hover {
+  border-color: var(--primary);
+}
+
+@media (max-width: 600px) {
+  .complexity-input-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .complexity-input-actions {
+    flex-direction: column;
+  }
+
+  .complexity-clear-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,130 @@
+
+.complexity-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 5px 0 35px;
+}
+
+/* Breadcrumb */
+
+.complexity-page-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.breadcrumb-separator {
+  font-size: 22px;
+  color: var(--muted);
+}
+
+.breadcrumb-current {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+/* Hero */
+
+.complexity-page-hero {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 32px;
+}
+
+.complexity-page-hero-icon {
+  width: 86px;
+  height: 86px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: linear-gradient(
+    135deg,
+    #6d28d9,
+    #9333ea
+  );
+  border: 1px solid #a855f7;
+  border-radius: 19px;
+  box-shadow: 0 8px 25px rgba(126, 34, 206, 0.2);
+}
+
+.complexity-page-hero-icon span {
+  font-size: 43px;
+  font-weight: 700;
+}
+
+.complexity-page-hero h1 {
+  margin: 0 0 9px;
+  color: var(--foreground);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 750;
+  letter-spacing: -1px;
+}
+
+.complexity-page-hero p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Workspace */
+
+.complexity-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  align-items: stretch;
+  gap: 18px;
+  width: 100%;
+}
+
+.complexity-workspace > * {
+  min-width: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .complexity-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .complexity-page {
+    padding-top: 0;
+  }
+
+  .complexity-page-breadcrumb {
+    margin-bottom: 24px;
+  }
+
+  .complexity-page-hero {
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+
+  .complexity-page-hero-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 13px;
+  }
+
+  .complexity-page-hero-icon span {
+    font-size: 30px;
+  }
+
+  .complexity-page-hero h1 {
+    font-size: 25px;
+  }
+
+  .complexity-page-hero p {
+    font-size: 13px;
+  }
+}

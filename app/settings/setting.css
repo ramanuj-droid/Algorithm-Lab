@@ -1,0 +1,255 @@
+
+.settings-page {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+/* Header */
+
+.settings-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.settings-header-icon {
+  width: 53px;
+  height: 53px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a78bfa;
+  background: rgba(139, 92, 246, 0.13);
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: 13px;
+}
+
+.settings-header h1 {
+  margin: 0 0 6px;
+  color: var(--foreground);
+  font-size: 27px;
+  font-weight: 750;
+}
+
+.settings-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Cards */
+
+.settings-card {
+  margin-bottom: 20px;
+  padding: 22px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+}
+
+/* Section Heading */
+
+.settings-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.settings-section-icon {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  background: rgba(139, 92, 246, 0.1);
+  border-radius: 9px;
+}
+
+.settings-section-heading h2 {
+  margin: 0 0 5px;
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.settings-section-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* Options */
+
+.settings-option {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.settings-option:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.settings-option h3 {
+  margin: 0 0 5px;
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.settings-option p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* Theme Options */
+
+.theme-options {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.theme-options button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  color: var(--muted);
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.theme-options button.active {
+  color: var(--primary);
+  background: rgba(139, 92, 246, 0.1);
+  border-color: var(--primary);
+}
+
+/* Select */
+
+.settings-option select {
+  min-width: 115px;
+  padding: 9px 12px;
+  color: var(--foreground);
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  outline: none;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.settings-option select:focus {
+  border-color: var(--primary);
+}
+
+/* Toggle */
+
+.settings-toggle {
+  width: 42px;
+  height: 23px;
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.settings-toggle span {
+  width: 15px;
+  height: 15px;
+  background: var(--muted);
+  border-radius: 50%;
+  transition: 0.2s ease;
+}
+
+.settings-toggle.enabled {
+  justify-content: flex-end;
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.settings-toggle.enabled span {
+  background: #fff;
+}
+
+/* Footer */
+
+.settings-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 5px 2px;
+}
+
+.settings-reset-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  color: #f87171;
+  background: transparent;
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.settings-reset-btn:hover {
+  background: rgba(248, 113, 113, 0.08);
+}
+
+.settings-default-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+  .settings-page {
+    padding: 20px 15px;
+  }
+
+  .settings-card {
+    padding: 16px;
+  }
+
+  .settings-option {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .settings-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,165 @@
+.problem-description {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 24px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+
+/* Sections */
+
+.description-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.description-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--primary);
+}
+
+.description-heading h2 {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Statement */
+
+.problem-statement {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+/* Examples */
+
+.examples-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.example-card {
+  padding: 16px;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+}
+
+.example-card h3 {
+  margin: 0 0 15px;
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.example-content {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.example-item {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.example-item span,
+.example-explanation span {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.example-item code {
+  width: fit-content;
+  max-width: 100%;
+  padding: 8px 11px;
+  overflow-wrap: anywhere;
+  color: var(--foreground);
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.example-explanation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.example-explanation p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Constraints */
+
+.constraints-list,
+.hints-list {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.constraints-list li,
+.hints-list li {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.constraints-list code {
+  color: var(--foreground);
+  font-family: monospace;
+  font-size: 12px;
+}
+
+/* Hints */
+
+.hints-section {
+  padding: 16px;
+  background: rgba(234, 179, 8, 0.06);
+  border: 1px solid rgba(234, 179, 8, 0.2);
+  border-radius: 10px;
+}
+
+.hints-section .description-heading {
+  color: #eab308;
+}
+
+.hints-list {
+  padding-left: 18px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .problem-description {
+    padding: 17px;
+    gap: 23px;
+  }
+
+  .example-card {
+    padding: 13px;
+  }
+}
