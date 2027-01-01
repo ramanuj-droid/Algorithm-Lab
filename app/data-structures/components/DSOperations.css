@@ -1,0 +1,164 @@
+
+.ds-operations {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Heading */
+
+.ds-operations-heading {
+  padding: 22px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.ds-section-label {
+  color: #eab308;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.2px;
+}
+
+.ds-operations-heading h2 {
+  margin: 8px 0;
+  color: var(--foreground);
+  font-size: 23px;
+  font-weight: 750;
+}
+
+.ds-operations-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Operation Cards */
+
+.ds-operations-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ds-operation-card {
+  min-width: 0;
+  padding: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: border-color 0.2s ease;
+}
+
+.ds-operation-card:hover {
+  border-color: rgba(234, 179, 8, 0.5);
+}
+
+.ds-operation-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+
+.ds-operation-number {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #eab308;
+  background: rgba(234, 179, 8, 0.12);
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.ds-operation-top h3 {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ds-operation-description {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Steps */
+
+.ds-operation-steps h4 {
+  margin: 0 0 10px;
+  color: var(--foreground);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ds-operation-steps ol {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding-left: 19px;
+}
+
+.ds-operation-steps li {
+  padding-left: 3px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Example */
+
+.ds-operation-example {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 17px;
+  padding: 12px;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.ds-operation-example span {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ds-operation-example code {
+  color: var(--foreground);
+  font-family: monospace;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .ds-operations-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .ds-operations-heading,
+  .ds-operation-card {
+    padding: 16px;
+  }
+
+  .ds-operations-heading h2 {
+    font-size: 20px;
+  }
+}

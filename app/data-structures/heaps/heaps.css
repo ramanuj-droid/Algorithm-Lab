@@ -1,0 +1,53 @@
+
+.data-structure-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 24px 3%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: var(--background);
+}
+
+.ds-tab-content {
+  width: 100%;
+  min-width: 0;
+  animation: dsPageFade 0.3s ease;
+}
+
+.ds-operations-implementation {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+@keyframes dsPageFade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .data-structure-page {
+    padding: 18px 16px;
+    gap: 20px;
+  }
+
+  .ds-operations-implementation {
+    gap: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .data-structure-page {
+    padding: 14px 12px;
+    gap: 18px;
+  }
+}

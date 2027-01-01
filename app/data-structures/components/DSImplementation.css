@@ -1,0 +1,199 @@
+
+.ds-implementation {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Heading */
+
+.ds-implementation-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 22px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.ds-implementation-heading h2 {
+  margin: 8px 0;
+  color: var(--foreground);
+  font-size: 23px;
+  font-weight: 750;
+}
+
+.ds-implementation-heading p {
+  max-width: 650px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ds-implementation-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #eab308;
+  background: rgba(234, 179, 8, 0.12);
+  border: 1px solid rgba(234, 179, 8, 0.25);
+  border-radius: 11px;
+}
+
+/* Code Card */
+
+.ds-code-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+/* Toolbar */
+
+.ds-code-toolbar {
+  min-height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 15px;
+  background: var(--surface-secondary);
+  border-bottom: 1px solid var(--border);
+}
+
+.ds-code-language-tabs {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.ds-code-language-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.ds-code-language-tabs button {
+  padding: 9px 13px;
+  flex-shrink: 0;
+  color: var(--muted);
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.ds-code-language-tabs button:hover {
+  color: var(--foreground);
+  background: var(--surface);
+}
+
+.ds-code-language-tabs button.active {
+  color: #171717;
+  background: #facc15;
+}
+
+/* Copy */
+
+.ds-copy-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 11px;
+  flex-shrink: 0;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.ds-copy-btn:hover {
+  color: var(--foreground);
+  border-color: var(--primary);
+}
+
+/* Code Content */
+
+.ds-code-content {
+  width: 100%;
+  min-height: 220px;
+  max-height: 520px;
+  overflow: auto;
+  padding: 20px;
+  background: var(--surface);
+}
+
+.ds-code-content pre {
+  margin: 0;
+  color: var(--foreground);
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.85;
+  tab-size: 4;
+  white-space: pre;
+}
+
+.ds-code-content code {
+  font-family: inherit;
+}
+
+/* Footer */
+
+.ds-code-footer {
+  min-height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 15px;
+  color: var(--muted);
+  background: var(--surface-secondary);
+  border-top: 1px solid var(--border);
+  font-size: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .ds-implementation-heading {
+    padding: 16px;
+  }
+
+  .ds-implementation-heading h2 {
+    font-size: 20px;
+  }
+
+  .ds-code-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ds-code-language-tabs {
+    width: 100%;
+  }
+
+  .ds-code-content {
+    padding: 15px;
+  }
+
+  .ds-code-content pre {
+    font-size: 12px;
+  }
+}

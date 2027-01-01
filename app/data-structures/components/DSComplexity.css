@@ -1,0 +1,218 @@
+
+.ds-complexity {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  animation: dsComplexityFade 0.3s ease;
+}
+
+.ds-complexity-heading h2 {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.ds-complexity-heading p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ds-complexity-card {
+  width: 100%;
+  overflow: hidden;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.ds-complexity-card-header {
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ds-complexity-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--foreground);
+}
+
+.ds-complexity-card-title svg {
+  color: #d6a900;
+}
+
+.ds-complexity-card-title h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.ds-complexity-card-header > span {
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: var(--surface-secondary);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ds-complexity-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ds-complexity-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 620px;
+}
+
+.ds-complexity-table th {
+  padding: 14px 20px;
+  background: var(--surface-secondary);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.ds-complexity-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  color: var(--foreground);
+  font-size: 13px;
+}
+
+.ds-complexity-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ds-complexity-table tbody tr:hover {
+  background: var(--surface-secondary);
+}
+
+.ds-complexity-table td:first-child {
+  font-weight: 600;
+}
+
+.ds-complexity-value {
+  display: inline-flex;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: var(--surface-secondary);
+  color: var(--foreground);
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.ds-space-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.ds-space-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: rgba(250, 204, 21, 0.13);
+  color: #d6a900;
+}
+
+.ds-space-content h3 {
+  margin: 0 0 8px;
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.ds-space-content p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ds-complexity-notes {
+  padding: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.ds-notes-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 14px;
+  color: var(--foreground);
+}
+
+.ds-notes-heading svg {
+  color: #d6a900;
+}
+
+.ds-notes-heading h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.ds-complexity-notes ul {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ds-complexity-notes li {
+  padding-left: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@keyframes dsComplexityFade {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .ds-complexity-heading h2 {
+    font-size: 19px;
+  }
+
+  .ds-complexity-card-header {
+    padding: 15px;
+  }
+
+  .ds-space-card,
+  .ds-complexity-notes {
+    padding: 16px;
+  }
+}
